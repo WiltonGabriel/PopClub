@@ -1,5 +1,6 @@
 import { PrismaClient, Role, Prisma } from "@prisma/client";
 import bcrypt from "bcryptjs";
+import { seedCatalogCombosAndPromotions } from "../src/services/catalogSeedExtrasService";
 
 const prisma = new PrismaClient();
 
@@ -1185,6 +1186,11 @@ async function main() {
       },
     ],
   });
+
+  const extrasSummary = await seedCatalogCombosAndPromotions(prisma);
+  console.log(
+    `⚡ Combos extras criados: ${extrasSummary.combosCreated} | Promoções extras criadas: ${extrasSummary.promotionsCreated}`
+  );
 
   console.log("✅ Produtos e Combos cadastrados e complementos vinculados com sucesso.");
 
