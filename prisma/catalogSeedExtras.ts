@@ -6,7 +6,7 @@ import {
   DEFAULT_EXTRA_COMBOS,
   DEFAULT_EXTRA_PROMOTIONS,
   DefaultComboDefinition,
-} from "@/domain/catalog/defaultCombosAndPromotions";
+} from "./catalogCombosAndPromotions";
 
 export interface CatalogExtrasSeedSummary {
   combosCreated: number;

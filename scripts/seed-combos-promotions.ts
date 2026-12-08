@@ -1,5 +1,5 @@
 import { PrismaClient } from "@prisma/client";
-import { seedCatalogCombosAndPromotions } from "../src/services/catalogSeedExtrasService";
+import { seedCatalogCombosAndPromotions } from "../prisma/catalogSeedExtras";
 
 const prisma = new PrismaClient();
 

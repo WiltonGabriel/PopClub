@@ -4,10 +4,10 @@ import {
   calculateComboSavings,
   DEFAULT_EXTRA_COMBOS,
   DEFAULT_EXTRA_PROMOTIONS,
-} from "@/domain/catalog/defaultCombosAndPromotions";
+} from "../../prisma/catalogCombosAndPromotions";
 import { PromotionDomainService } from "@/domain/services/PromotionDomainService";
 import { createPromotionSchema } from "@/lib/validations/promotion";
-import { seedCatalogCombosAndPromotions } from "@/services/catalogSeedExtrasService";
+import { seedCatalogCombosAndPromotions } from "../../prisma/catalogSeedExtras";
 
 const BASE_CATALOG_PRICES: Record<string, number> = {
   "Copo 300ml Tradicional": 21.9,

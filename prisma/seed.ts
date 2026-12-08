@@ -1,6 +1,6 @@
 import { PrismaClient, Role, Prisma } from "@prisma/client";
 import bcrypt from "bcryptjs";
-import { seedCatalogCombosAndPromotions } from "../src/services/catalogSeedExtrasService";
+import { seedCatalogCombosAndPromotions } from "./catalogSeedExtras";
 
 const prisma = new PrismaClient();
 
